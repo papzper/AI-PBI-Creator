@@ -1,13 +1,5 @@
 # Product Vision and Value Proposition Design
 
-## Facilitators
-
-- **Knot Patchares Santivijai** – PO Manager (Back Office & Finance)
-- **Nongporn Treamtrakanpon** – PO (FOOD)
-- **Pap Supajak Thamwongsa** – Product Strategist, Product CoE
-
----
-
 ## Agenda
 
 1. Understanding Value Proposition and JTBD

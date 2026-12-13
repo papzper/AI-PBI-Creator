@@ -104,14 +104,8 @@ PBI ต้องมีรายละเอียดดังนี้:
 
 ## 7. Standard การประเมินราคา
 
-7.1 ค่า Labor Cost ต่อ Manday:  
-- SVP = 40,000  
-- VP = 28,000  
-- AVP = 14,000  
-- GM = 14,000  
-- DM = 9,000  
-- SM = 6,000  
-- ST = 3,000  
+7.1 ค่า Labor Cost ต่อ Manday: ให้สอบถามอัตราของแต่ละระดับตำแหน่งจากผู้ใช้ก่อนคำนวณทุกครั้ง (ไม่มีค่าเริ่มต้น)  
+ตัวอย่างรูปแบบ (ตัวเลขสมมติ): Senior = X บาท/Manday, Mid-level = Y บาท/Manday, Junior = Z บาท/Manday  
 
 7.2 ค่า Cloud Solution: Azure/AWS ต่อปี  
 7.3 ค่า Maintenance: คิดเป็น Manday ต่อปี (≈10% ของ Development Cost)  
