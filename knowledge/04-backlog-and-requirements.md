@@ -179,7 +179,7 @@
 
 ## IT Service Management (ITSM Dashboard)
 
-[AXONS Project Portfolio](https://cpfito365.sharepoint.com/sites/AxonsProjectPortfolio)
+Track delivery in a shared project-portfolio dashboard:
 
 | View | Description |
 |------|-------------|
@@ -196,5 +196,5 @@
 
 - Incomplete infra, rushed delivery = slow future work
 
-[SonarQube Dashboard](https://sonarqube.cpf.co.th)
+Track it continuously with a code-quality tool such as SonarQube.
 
